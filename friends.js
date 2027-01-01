@@ -16,5 +16,13 @@ window.FRIENDS = [
     "description": "嗨你好我是411~",
     "website": 'https://luchen411.github.io/ask',
     "buttonText": "認識我"
+  },
+  {
+    "avatar": "https://github.com/Co2.png",
+    "name": "WeiWei",
+    "discord": "co2_tw",
+    "description": "预设文本",
+    "website": "https://weiwei54321.github.io/",
+    "buttonText": "認識我"
   }
 ];
