@@ -1,0 +1,29 @@
+/* Friends / 友站：桌面橫向卡片，手機單欄排列 */
+.friends{padding-top:125px;padding-bottom:130px;border-top:1px solid #ffffff12}
+.friends-intro{display:flex;align-items:end;justify-content:space-between;gap:30px;padding:58px 0 32px}
+.friends-intro h2{font-size:clamp(38px,5vw,62px);line-height:1.3;letter-spacing:-.06em;margin:0;font-weight:600}
+.friends-intro>p{color:#858b7f;font-size:12px;margin:0 0 8px}
+.friends-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:stretch}
+.friend-card{min-width:0;min-height:210px;padding:20px;background:var(--panel);border:1px solid #ffffff10;border-radius:3px;display:grid;grid-template-columns:64px minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:16px;align-items:start;transition:transform .25s,border-color .25s,background .25s}
+.friend-card:hover{transform:translateY(-4px);border-color:#c8f16955;background:#1b1f17}
+.friend-card-top{grid-column:1;grid-row:1/4;display:flex;flex-direction:column;align-items:center;gap:12px;margin:0}
+.friend-avatar{display:block;width:64px;height:64px;max-width:64px;aspect-ratio:1;border-radius:50%;object-fit:cover;border:1px solid #c8f16950;background:#24291e}
+.friend-index{font:10px var(--mono);color:#737b69}
+.friend-card h3{grid-column:2;grid-row:1;font-size:18px;line-height:1.3;margin:2px 0 5px;letter-spacing:-.04em}
+.friend-discord{grid-column:2;grid-row:2;font:10px var(--mono);color:#c8f169;margin:0 0 8px;overflow-wrap:anywhere}
+.friend-discord span{color:#737b69;margin-right:6px;font-size:9px}
+.friend-description{grid-column:2;grid-row:3;color:#969b8f;font-size:12px;line-height:1.75;margin:0 0 14px;overflow-wrap:anywhere}
+.friend-button{grid-column:1/-1;display:flex;justify-content:space-between;align-items:center;padding:9px 12px;margin-top:14px;border:1px solid #444b3b;color:var(--text);text-decoration:none;font-size:11px;transition:background .2s,color .2s,border-color .2s}
+.friend-button:hover{background:var(--accent);border-color:var(--accent);color:#171a12}
+.friend-button span{font-size:16px;color:var(--accent)}
+.friend-button:hover span{color:#171a12}
+.friends-loading,.friends-empty{color:#858b7f;font-size:13px;grid-column:1/-1;padding:20px 0}
+@media(max-width:1050px){.friends-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+  .friends{padding-top:85px;padding-bottom:90px}
+  .friends-intro{display:block;padding:45px 0 26px}
+  .friends-intro>p{margin-top:14px}
+  .friends-grid{grid-template-columns:1fr;gap:12px}
+  .friend-card{min-height:0;padding:18px;grid-template-columns:56px minmax(0,1fr);column-gap:14px}
+  .friend-avatar{width:56px;height:56px;max-width:56px}
+}

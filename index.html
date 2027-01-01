@@ -10,6 +10,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="friends.css">
+  <script src="friends.js" defer></script>
   <script src="script.js" defer></script>
 </head>
 <body>
@@ -21,6 +23,7 @@
       <a href="#work">项目</a>
       <a href="#notes">随笔</a>
       <a href="#faq">Q&amp;A</a>
+      <a href="#friends">友站</a>
       <a href="#contact">联系</a>
     </nav>
     <div class="top-actions">
@@ -28,7 +31,6 @@
       <button class="menu-toggle" id="menuToggle" aria-label="打开菜单" aria-expanded="false"><span></span><span></span></button>
     </div>
   </header>
-
   <main>
     <section class="hero section-wrap" id="home">
       <div class="hero-copy">
@@ -44,13 +46,12 @@
         <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
         <div class="orbit orbit-three"></div>
         <div class="core"><span id="randomFace" aria-label="隨機顏文字">AwA</span></div>
-        <span class="art-index">01 — 05</span>
+        <span class="art-index">01 — 06</span>
         <span class="art-caption">BEYOND IMAGINATION<br>BEYOND YOURSELF</span>
         <span class="cross cross-a">＋</span><span class="cross cross-b">＋</span>
       </div>
-      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 05</span></div>
+      <div class="hero-bottom"><span>SCROLL TO EXPLORE</span><span class="scroll-line"></span><span>01 / 06</span></div>
     </section>
-
     <section class="about section-wrap" id="about">
       <div class="section-heading"><p class="eyebrow">01 / ABOUT</p><span class="section-note">A LITTLE INTRODUCTION</span></div>
       <div class="about-grid">
@@ -66,7 +67,6 @@
         </div>
       </div>
     </section>
-
     <section class="work section-wrap" id="work">
       <div class="section-heading"><p class="eyebrow">02 / SELECTED WORK</p><span class="section-note">A FEW THINGS I'VE MADE</span></div>
       <div class="work-intro"><h2>個人專案<span class="dot">.</span></h2><p>一些小專案</p></div>
@@ -80,21 +80,18 @@
           <div class="project-arrow">↗</div>
         </a>
         <a class="project" href="#" data-project="03">
-          <div class="project-number">03</div><div class="project-main"><h3>TaskMNG(RE)</h3><p>使用Rust語言重寫的Windows Task Manager。</p><div class="tags"><span>EXPERIMENT</span><span>IN PROGRESS</span> <span>RUST</span> </div></div>
+          <div class="project-number">03</div><div class="project-main"><h3>TaskMNG(RE)</h3><p>使用Rust語言重寫的Windows Task Manager。</p><div class="tags"><span>EXPERIMENT</span><span>IN PROGRESS</span><span>RUST</span></div></div>
           <div class="project-arrow">↗</div>
         </a>
       </div>
     </section>
-
     <section class="notes section-wrap" id="notes">
-      <div class="section-heading"><p class="eyebrow">03 / NOTES</p><span class="section-note">THOUGHTS & FRAGMENTS</span></div>
+      <div class="section-heading"><p class="eyebrow">03 / NOTES</p><span class="section-note">THOUGHTS &amp; FRAGMENTS</span></div>
       <div class="notes-grid">
         <h2>最喜歡的<br>名言<span class="dot">.</span></h2>
         <div class="note-card"><span class="note-date">A NOTE TO SELF · 001</span><p>A bug is just bug.But many bug make code work! (翻譯 : 一個Bug是Bug，一堆Bug能Work!)</p><span class="note-sign">— KEEP MAKING</span></div>
       </div>
     </section>
-
-
     <section class="faq section-wrap" id="faq">
       <div class="section-heading"><p class="eyebrow">04 / Q&amp;A</p><span class="section-note">QUESTIONS, ANSWERED</span></div>
       <div class="faq-intro">
@@ -121,8 +118,19 @@
       </div>
     </section>
 
+    <section class="friends section-wrap" id="friends">
+      <div class="section-heading"><p class="eyebrow">05 / FRIENDS</p><span class="section-note">PEOPLE &amp; PLACES WORTH VISITING</span></div>
+      <div class="friends-intro">
+        <h2>友站<span class="dot">.</span></h2>
+        <p>一些值得認識的人，以及他們的小小角落。</p>
+      </div>
+      <div class="friends-grid" id="friendsGrid" aria-live="polite">
+        <p class="friends-loading">正在載入友站…</p>
+      </div>
+    </section>
+
     <section class="contact section-wrap" id="contact">
-      <div class="section-heading"><p class="eyebrow">05 / CONTACT</p><span class="section-note">SAY HELLO</span></div>
+      <div class="section-heading"><p class="eyebrow">06 / CONTACT</p><span class="section-note">SAY HELLO</span></div>
       <p class="contact-kicker">CONTACT</p>
       <h2>聯繫我<span class="dot">.</span></h2>
       <p class="contact-desc">项目合作、技术交流，还是单纯打个招呼，都欢迎联系我。</p>
@@ -130,7 +138,6 @@
       <div class="socials"><a href="https://github.com/LuChen411" aria-label="GitHub">GITHUB ↗</a><a href="https://discord.gg/invite/vv2a9DCRRX" aria-label="Discord">DISCORD ↗</a><a href="https://www.youtube.com/@LuChen411" aria-label="Youtube">YOUTUBE ↗</a></div>
     </section>
   </main>
-
   <footer class="footer"><a class="wordmark" href="#home"><span class="mark">N.</span><span>LuChen411</span></a><span>超越.</span><span>© <span id="year"></span> LCMY Studio</span></footer>
 </body>
 </html>
